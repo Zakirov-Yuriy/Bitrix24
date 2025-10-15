@@ -28,7 +28,7 @@
 
 Этот скрипт не требует настройки. URL вебхука Albato и данные лида уже указаны в скрипте.
 
-![Скриншот работы task1](images/albado.png)
+![Скриншот работы task1](images/albado .png)
 
 
 # task2\_bitrix24\_sender.py
